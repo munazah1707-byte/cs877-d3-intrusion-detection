@@ -1,0 +1,41 @@
+selected_feature_k40
+Flow Duration
+Bwd Packet Length Max
+Bwd Packet Length Min
+Bwd Packet Length Mean
+Bwd Packet Length Std
+Flow IAT Mean
+Flow IAT Std
+Flow IAT Max
+Fwd IAT Total
+Fwd IAT Mean
+Fwd IAT Std
+Fwd IAT Max
+Fwd IAT Min
+Bwd IAT Total
+Bwd IAT Mean
+Bwd IAT Max
+Bwd IAT Min
+Fwd PSH Flags
+Min Packet Length
+Max Packet Length
+Packet Length Mean
+Packet Length Std
+Packet Length Variance
+FIN Flag Count
+SYN Flag Count
+PSH Flag Count
+ACK Flag Count
+URG Flag Count
+Down/Up Ratio
+Average Packet Size
+Avg Bwd Segment Size
+Init_Win_bytes_forward
+Init_Win_bytes_backward
+Active Mean
+Active Std
+Active Max
+Active Min
+Idle Mean
+Idle Max
+Idle Min

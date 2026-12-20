@@ -1,0 +1,15 @@
+\begin{tabular}{lccc}
+\toprule
+Model & Macro-F1, 12 classes (\%) & Macro-F1, web attacks merged, 11 classes (\%) & Gain (points) \\
+\midrule
+LSTM-70 (cw) & $73.17\pm1.02$ & $82.40\pm1.09$ & +9.23 \\
+MLP-70 (cw) & $77.95\pm8.68$ & $87.65\pm9.19$ & +9.70 \\
+MLP-70 (no cw) & $85.87\pm0.18$ & $95.33\pm0.24$ & +9.46 \\
+MLP-40 (cw) [proposed] & $75.91\pm8.68$ & $85.31\pm9.28$ & +9.40 \\
+MLP-40 (no cw) & $84.19\pm0.20$ & $93.44\pm0.22$ & +9.26 \\
+MLP-40 (cw, Brute$\times$0.5) & $80.61\pm0.78$ & $90.39\pm0.79$ & +9.78 \\
+Random Forest-70 & $92.76\pm0.95$ & $99.60\pm0.02$ & +6.84 \\
+LightGBM-70$^{\dagger}$ & $18.20\pm1.86$ & $19.86\pm2.02$ & +1.65 \\
+XGBoost-70 & $92.67\pm0.74$ & $99.71\pm0.04$ & +7.04 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - XSS"
+  ],
+  "seeds": [
+    42
+  ],
+  "provisional": true,
+  "source": "notebook408fcf2a75.ipynb outputs",
+  "note": "grid file holds only the 15 best of 28 settings (all the notebook printed)"
+}
